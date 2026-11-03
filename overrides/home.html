@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{#- Главная: сцена с замком на весь первый экран, под ней разделы вики -#}
+{% block container %}
+  <div class="md-content sl-home" data-md-component="content">
+    <section class="sl-hero">
+      <img class="sl-hero__img" src="{{ 'assets/images/hero.jpg' | url }}" alt="Замок на холме среди елей под полной луной" width="1248" height="832" fetchpriority="high">
+      <div class="sl-hero__text">
+        <h1 class="sl-hero__title">{{ page.meta.hero_title }}</h1>
+        <p class="sl-hero__lead">{{ page.meta.hero_lead }}</p>
+        <div class="sl-hero__actions md-typeset">
+          <a class="md-button md-button--primary" href="{{ 'start/start/' | url }}">Первые шаги</a>
+          <a class="md-button" href="{{ 'lore/novomu-igroku/' | url }}">Читать лор</a>
+        </div>
+      </div>
+    </section>
+    <article class="md-content__inner md-typeset sl-enter">
+      {{ page.content }}
+    </article>
+  </div>
+{% endblock %}

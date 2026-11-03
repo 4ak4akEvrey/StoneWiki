@@ -26,7 +26,7 @@
             {% if page.meta and page.meta.title %}
               {{ page.meta.title }}
             {% else %}
-              {{ page.title }}
+              {{ page.title | plain }}
             {% endif %}
           </span>
         </div>

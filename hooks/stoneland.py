@@ -1,28 +1,25 @@
 import re
 from html import escape
 
-# ── Эмодзи перед H1 и подзаголовок-описание под ним ──
-# Эмодзи берётся из front matter `emoji:` или из начала названия в nav (mkdocs.yml).
+# ── Подзаголовок-описание под H1 и фильтр `plain` для шаблонов ──
 # Подзаголовок — из front matter `description:`.
+# `plain` убирает эмодзи в начале названия (в меню они остаются, в крошках и шапке — нет).
 
-LEAD = re.compile(r'^([^\w\s«"(]+)\s+')
-H1 = re.compile(r'<h1([^>]*)>')
+LEAD = re.compile(r'^[^\w\s«"(]+\s+')
 
 
-def lead(title):
-    m = LEAD.match(title or '')
-    return m.group(1) if m else ''
+def plain(title):
+    return LEAD.sub('', str(title or ''))
+
+
+def on_env(env, **kw):
+    env.filters['plain'] = plain
+    return env
 
 
 def on_page_content(html, page, **kw):
-    e = page.meta.get('emoji') or lead(page.title)
     d = page.meta.get('description')
-    m = H1.search(html)
-    if not m:
+    if not d or '</h1>' not in html:
         return html
-    if e and not lead(re.sub(r'<[^>]+>', '', html[m.end():m.end() + 64])):
-        html = html[:m.end()] + f'<span class="sl-emoji">{e}</span>' + html[m.end():]
-    if d:
-        i = html.index('</h1>') + 5
-        html = html[:i] + f'<p class="sl-desc">{escape(d)}</p>' + html[i:]
-    return html
+    i = html.index('</h1>') + 5
+    return html[:i] + f'<p class="sl-desc">{escape(d)}</p>' + html[i:]

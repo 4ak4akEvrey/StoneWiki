@@ -3,11 +3,11 @@
 {% block container %}
   <div class="md-content" data-md-component="content">
     {% if page.meta and page.meta.banner %}
-      <div class="page-banner fx-fade-up">
+      <div class="page-banner">
         <img src="{{ page.meta.banner | url }}" alt="" class="page-banner__img">
       </div>
     {% endif %}
-    <article class="md-content__inner md-typeset fx-fade-up fx-fade-up--delay">
+    <article class="md-content__inner md-typeset sl-enter">
       {% set crumbs = page.ancestors | reverse | list %}
       {% if page.is_index and crumbs %}
         {% set crumbs = crumbs[:-1] %}
@@ -18,7 +18,7 @@
       <div class="sl-page-top">
         <nav class="sl-crumbs" aria-label="Раздел">
           {% for c in crumbs %}
-            <span class="sl-crumbs__item">{{ c.title }}</span>
+            <span class="sl-crumbs__item">{{ c.title | plain }}</span>
           {% endfor %}
         </nav>
         <button class="sl-copy" type="button" data-sl-copy title="Копировать ссылку на страницу">
@@ -34,13 +34,13 @@
           {% if page.previous_page %}
             <a class="sl-pager__link sl-pager__link--prev" href="{{ page.previous_page.url | url }}">
               <span class="sl-pager__label">← Назад</span>
-              <span class="sl-pager__title">{{ page.previous_page.title | striptags }}</span>
+              <span class="sl-pager__title">{{ page.previous_page.title | striptags | plain }}</span>
             </a>
           {% endif %}
           {% if page.next_page %}
             <a class="sl-pager__link sl-pager__link--next" href="{{ page.next_page.url | url }}">
               <span class="sl-pager__label">Далее →</span>
-              <span class="sl-pager__title">{{ page.next_page.title | striptags }}</span>
+              <span class="sl-pager__title">{{ page.next_page.title | striptags | plain }}</span>
             </a>
           {% endif %}
         </nav>
