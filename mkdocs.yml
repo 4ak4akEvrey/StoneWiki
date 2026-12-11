@@ -67,8 +67,12 @@ nav:
       - 📜 Договоры: main/town/contracts.md
     - 🌾 Земледелие:
       - 📋 Обзор: main/farming/index.md
+      - 🌱 Растения и урожай: main/farming/crops.md
       - 🚿 Лейки: main/farming/cans.md
       - ❓ Вопросы и советы: main/farming/faq.md
+    - 🍲 Готовка:
+      - 📋 Кухонные станции: main/cooking/index.md
+      - 🍵 Чаи и самовар: main/cooking/tea.md
   - Лор:
     - 🧭 Новому игроку: lore/novomu-igroku.md
     - 🌍 Мир: lore/mir.md
