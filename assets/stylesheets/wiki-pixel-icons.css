@@ -14,3 +14,72 @@
 [data-md-color-scheme="default"] .sl-nav-pixel {
   filter: brightness(0.65) saturate(1.12);
 }
+
+/* Иконки заголовков статей лора. В Markdown: { .sl-lore .sl-i-ship }. */
+.md-typeset .sl-lore {
+  --sl-size: 24px;
+  position: relative;
+  padding-inline-start: calc(var(--sl-size) + 0.4em);
+}
+
+.md-typeset h1.sl-lore { --sl-size: 40px; }
+.md-typeset h2.sl-lore { --sl-size: 32px; }
+
+.sl-lore::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: calc((1lh - var(--sl-size)) / 2);
+  width: var(--sl-size);
+  height: var(--sl-size);
+  background: url("../images/lore-headings.png") no-repeat;
+  background-size: 800% 500%;
+  background-position: calc(-1 * var(--sl-size) * var(--sl-x)) calc(-1 * var(--sl-size) * var(--sl-y));
+  image-rendering: pixelated;
+}
+
+[data-md-color-scheme="default"] .sl-lore::before {
+  filter: brightness(0.65) saturate(1.12);
+}
+
+/* Координаты в сетке 8 × 5. */
+.sl-i-compass { --sl-x: 0; --sl-y: 0; }
+.sl-i-globe { --sl-x: 1; --sl-y: 0; }
+.sl-i-shield { --sl-x: 2; --sl-y: 0; }
+.sl-i-ancestry { --sl-x: 3; --sl-y: 0; }
+.sl-i-scroll { --sl-x: 4; --sl-y: 0; }
+.sl-i-book { --sl-x: 5; --sl-y: 0; }
+.sl-i-human { --sl-x: 6; --sl-y: 0; }
+.sl-i-pick { --sl-x: 7; --sl-y: 0; }
+.sl-i-flame { --sl-x: 0; --sl-y: 1; }
+.sl-i-frog { --sl-x: 1; --sl-y: 1; }
+.sl-i-leaf { --sl-x: 2; --sl-y: 1; }
+.sl-i-castle { --sl-x: 3; --sl-y: 1; }
+.sl-i-map { --sl-x: 4; --sl-y: 1; }
+.sl-i-swords { --sl-x: 5; --sl-y: 1; }
+.sl-i-ship { --sl-x: 6; --sl-y: 1; }
+.sl-i-hourglass { --sl-x: 7; --sl-y: 1; }
+.sl-i-peaks { --sl-x: 0; --sl-y: 2; }
+.sl-i-island { --sl-x: 1; --sl-y: 2; }
+.sl-i-ruins { --sl-x: 2; --sl-y: 2; }
+.sl-i-king { --sl-x: 3; --sl-y: 2; }
+.sl-i-storm { --sl-x: 4; --sl-y: 2; }
+.sl-i-ring { --sl-x: 5; --sl-y: 2; }
+.sl-i-letter { --sl-x: 6; --sl-y: 2; }
+.sl-i-heir { --sl-x: 7; --sl-y: 2; }
+.sl-i-gate { --sl-x: 0; --sl-y: 3; }
+.sl-i-fan { --sl-x: 1; --sl-y: 3; }
+.sl-i-standard { --sl-x: 2; --sl-y: 3; }
+.sl-i-crown { --sl-x: 3; --sl-y: 3; }
+.sl-i-beast { --sl-x: 4; --sl-y: 3; }
+.sl-i-order { --sl-x: 5; --sl-y: 3; }
+.sl-i-moon { --sl-x: 6; --sl-y: 3; }
+.sl-i-star { --sl-x: 7; --sl-y: 3; }
+.sl-i-cave { --sl-x: 0; --sl-y: 4; }
+.sl-i-eye { --sl-x: 1; --sl-y: 4; }
+.sl-i-dawn { --sl-x: 2; --sl-y: 4; }
+.sl-i-wings { --sl-x: 3; --sl-y: 4; }
+.sl-i-drop { --sl-x: 4; --sl-y: 4; }
+.sl-i-sun { --sl-x: 5; --sl-y: 4; }
+.sl-i-pagoda { --sl-x: 6; --sl-y: 4; }
+.sl-i-shrine { --sl-x: 7; --sl-y: 4; }
