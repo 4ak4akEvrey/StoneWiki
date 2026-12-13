@@ -44,6 +44,32 @@ _NAV_ICON_PREFIX = re.compile(
 )
 
 
+# Для вкладок нужны отдельные PNG. У главной страницы остаётся логотип.
+TAB_ICONS = {
+    '🧭': 'compass', '🌱': 'sprout', '🎯': 'target', '🎭': 'theatre',
+    '🌡': 'temperature', '🎵': 'music', '📋': 'overview', '🧑': 'human',
+    '⛏': 'dwarf', '🌿': 'elf', '🐈': 'khajiit', '🐸': 'mongrel',
+    '👹': 'ogre', '🔥': 'tiefling', '🏗': 'construction', '💰': 'economy',
+    '🗺': 'map', '📜': 'contracts', '🚿': 'watering-can', '❓': 'faq',
+    '🍵': 'tea', '🌍': 'world', '🛡': 'shield', '🧬': 'ancestry', '📖': 'book',
+}
+
+
+def _browser_tab(output):
+    """Keep the navigation symbol out of the tab text and use its pixel icon."""
+    title = re.search(r'<title>(\S+) ', output)
+    if not title:
+        return output
+    symbol = title[1].replace('\ufe0f', '')
+    if symbol not in NAV_ICONS:
+        return output
+    output = output[:title.start(1)] + output[title.end():]
+    icon = TAB_ICONS.get(symbol)
+    if icon:
+        output = output.replace('assets/images/favicon.png"', f'assets/images/tab-{icon}.png"', 1)
+    return output
+
+
 def on_post_page(output, **kw):
     """Replace the leading emoji in Material navigation labels."""
     def replace_icon(match):
@@ -58,7 +84,7 @@ def on_post_page(output, **kw):
             f'style="--sl-icon-x:{column};--sl-icon-y:{row}"></span>'
         )
 
-    return _NAV_ICON_PREFIX.sub(replace_icon, output)
+    return _NAV_ICON_PREFIX.sub(replace_icon, _browser_tab(output))
 
 
 def on_post_template(output, template_name, **kw):

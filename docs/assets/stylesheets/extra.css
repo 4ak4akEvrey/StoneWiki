@@ -682,78 +682,147 @@
   padding-left: 1.2rem;
 }
 
-/* ═══════════════════════════════════════════════
-   Подсказки — спокойная плашка, цвет только у значка
-   ═══════════════════════════════════════════════ */
-.md-typeset .admonition,
-.md-typeset details {
-  --sl-c: var(--sl-muted);
-  margin: 1.2rem 0;
-  padding: 0 0.8rem;
-  border: 1px solid var(--sl-border);
-  border-left: 2px solid var(--sl-c);
-  border-radius: 8px;
-  background-color: var(--sl-surface);
+/* Подсказки и раскрывающиеся заметки. Иконки идут слева направо в callouts.png. */
+.md-typeset :is(.admonition, details)[class] {
+  --sl-tone: #79b4bd;
+  --sl-symbol: 0;
+  --sl-pad: 20px;
+  --sl-icon: 32px;
+  --sl-gutter: calc(var(--sl-icon) + 16px);
+  position: relative;
+  margin: 24px 0;
+  padding: 16px var(--sl-pad);
+  padding-inline-start: calc(var(--sl-pad) + var(--sl-gutter));
+  border: 1px solid color-mix(in srgb, var(--sl-tone) 23%, var(--sl-border));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--sl-tone) 5%, var(--sl-surface));
   box-shadow: none;
+  color: var(--sl-text);
   font-size: 0.75rem;
+  line-height: 1.6;
 }
 
-.md-typeset .admonition > .admonition-title,
-.md-typeset details > summary {
-  margin: 0 -0.8rem;
-  padding: 0.6rem 0.8rem 0 2.4rem;
-  border: none;
-  background-color: transparent;
-  font-weight: 600;
-  color: var(--sl-strong);
+.md-typeset :is(.admonition, details):is(.tip, .hint, .success, .check, .done) {
+  --sl-tone: #8eb776;
+  --sl-symbol: 1;
+}
+
+.md-typeset :is(.admonition, details):is(.warning, .caution, .attention, .important) {
+  --sl-tone: var(--sl-accent);
+  --sl-symbol: 2;
+}
+
+.md-typeset :is(.admonition, details):is(.danger, .error, .failure, .bug) {
+  --sl-tone: #df7665;
+  --sl-symbol: 3;
+}
+
+.md-typeset :is(.admonition, details).info { --sl-symbol: 4; }
+.md-typeset :is(.admonition, details).note { --sl-symbol: 5; }
+.md-typeset :is(.admonition, details).question { --sl-symbol: 6; }
+.md-typeset :is(.admonition, details).example { --sl-symbol: 7; }
+.md-typeset .admonition.locked { --sl-symbol: 8; }
+.md-typeset .admonition.crops { --sl-symbol: 9; }
+.md-typeset .admonition.roleplay { --sl-symbol: 10; }
+
+.md-typeset :is(.admonition, details)::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: var(--sl-pad);
+  top: 16px;
+  width: var(--sl-icon);
+  height: var(--sl-icon);
+  background: url("../images/callouts.png") no-repeat;
+  background-size: 1100% 100%;
+  background-position: calc(-1 * var(--sl-symbol) * var(--sl-icon)) 0;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+[data-md-color-scheme="default"] .md-typeset :is(.admonition, details)::before {
+  filter: brightness(0.72) saturate(1.15);
 }
 
 .md-typeset .admonition > .admonition-title::before,
 .md-typeset details > summary::before {
-  left: 0.8rem;
-  top: 0.65rem;
-  background-color: var(--sl-c);
+  display: none;
 }
 
-.md-typeset details > summary::after {
-  top: 0.65rem;
-  color: var(--sl-muted);
+.md-typeset .admonition > :first-child,
+.md-typeset .admonition > .admonition-title + *,
+.md-typeset details[class] > summary + * {
+  margin-top: 0;
 }
 
-.md-typeset details:not([open]) > summary {
-  padding-bottom: 0.6rem;
+html .md-typeset :is(.admonition, details) > :last-child {
+  margin-bottom: 0;
 }
 
-.md-typeset .admonition > :last-child,
-.md-typeset details > :last-child {
-  margin-bottom: 0.6rem;
+.md-typeset .admonition > .admonition-title,
+.md-typeset details[class] > summary {
+  margin: 0 0 4px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--sl-strong);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-wrap: pretty;
 }
 
-/* Material красит рамку по типу подсказки — возвращаем тонкую линию */
-.md-typeset .admonition[class],
-.md-typeset details[class] {
-  border-color: var(--sl-border);
-  border-left-color: var(--sl-c);
+.md-typeset details[class] > summary {
+  margin: -16px calc(-1 * var(--sl-pad)) 0;
+  margin-inline-start: calc(-1 * (var(--sl-pad) + var(--sl-gutter)));
+  padding: 20px calc(var(--sl-pad) + 28px);
+  padding-inline-start: calc(var(--sl-pad) + var(--sl-gutter));
+  border-radius: inherit;
 }
 
-/* Пустой заголовок (!!! quote "") — без верхнего отступа */
-.md-typeset .admonition > p:first-child {
-  margin-top: 0.6rem;
+.md-typeset details[class] > summary::after {
+  inset-inline-end: var(--sl-pad);
+  top: 22px;
+  color: var(--sl-second);
 }
 
-.md-typeset .admonition.tip, .md-typeset details.tip,
-.md-typeset .admonition.hint, .md-typeset details.hint,
-.md-typeset .admonition.success, .md-typeset details.success,
-.md-typeset .admonition.check, .md-typeset details.check,
-.md-typeset .admonition.done, .md-typeset details.done { --sl-c: #7fa36b; }
-.md-typeset .admonition.warning, .md-typeset details.warning,
-.md-typeset .admonition.caution, .md-typeset details.caution,
-.md-typeset .admonition.attention, .md-typeset details.attention,
-.md-typeset .admonition.important, .md-typeset details.important { --sl-c: var(--sl-accent); }
-.md-typeset .admonition.danger, .md-typeset details.danger,
-.md-typeset .admonition.error, .md-typeset details.error,
-.md-typeset .admonition.failure, .md-typeset details.failure,
-.md-typeset .admonition.bug, .md-typeset details.bug { --sl-c: #d0675a; }
+.md-typeset details[class]:not([open]) > summary { margin-bottom: -16px; }
+.md-typeset details[class] > summary:focus-visible {
+  outline: 2px solid var(--sl-accent);
+  outline-offset: -2px;
+}
+
+@media (max-width: 40em) {
+  .md-typeset :is(.admonition, details)[class] {
+    --sl-pad: 16px;
+    --sl-icon: 24px;
+    --sl-gutter: 36px;
+    padding-inline-start: var(--sl-pad);
+  }
+
+  .md-typeset .admonition > :first-child {
+    min-height: var(--sl-icon);
+    padding-inline-start: var(--sl-gutter);
+  }
+
+  .md-typeset .admonition > .admonition-title { margin-bottom: 8px; }
+  .md-typeset details[class] > summary {
+    margin-inline-start: calc(-1 * var(--sl-pad));
+    padding-block: 16px;
+  }
+  .md-typeset details[class] > summary::after { top: 18px; }
+  .md-typeset details table:not([class]) :is(th, td) {
+    padding: 8px;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 30em) {
+  .md-typeset :is(.admonition, details)[class] {
+    --sl-pad: 12px;
+    --sl-gutter: 32px;
+    margin-inline: -16px;
+  }
+}
 
 /* ─── Таблицы ─── */
 .md-typeset table:not([class]) {
