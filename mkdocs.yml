@@ -104,6 +104,7 @@ hooks:
 
 extra_css:
   - assets/stylesheets/extra.css?v=7
+  - assets/stylesheets/wiki-pixel-icons.css
 
 extra_javascript:
   - assets/javascripts/transitions.js?v=7
