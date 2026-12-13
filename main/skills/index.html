@@ -16,7 +16,7 @@
         <link rel="prev" href="../../start/start/">
       
       
-        <link rel="next" href="../roleplay/">
+        <link rel="next" href="../forging/">
       
       
         
@@ -458,6 +458,8 @@
       
         
       
+        
+      
     
     
     
@@ -676,6 +678,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../forging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class="sl-nav-pixel" aria-hidden="true" style="--sl-icon-x:4;--sl-icon-y:1"></span>Ковка
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1896,8 +1926,8 @@
 <p>Навыки — главная часть геймплея на Stoneland. Всего есть <strong>6 веток</strong>: Телосложение, Кузнечное дело, Бой, Волшебство, Фермерство и Животноводство.</p>
 <p>Навыки изучаются за <strong>очки навыков</strong>. Очко даётся за каждые <strong>3 уровня</strong> прокачки ветки.</p>
 <div class="admonition danger locked">
-<p class="admonition-title">Навык останется навсегда</p>
-<p>Сбросить изученный навык и вернуть потраченные очки нельзя.</p>
+<p class="admonition-title">Что теряешь при сбросе</p>
+<p><strong>Сфера Забвения</strong> сбрасывает изученные навыки одной выбранной ветки и возвращает потраченные очки. Уровень ветки уменьшается вдвое с округлением вниз, а накопленный опыт до следующего уровня сгорает. Например, с 15-го уровня ты вернёшься на 7-й. При подтверждении сфера расходуется.</p>
 </div>
 <h2 id="teloslozhenie">Телосложение<a class="headerlink" href="#teloslozhenie" title="Permanent link">&para;</a></h2>
 <table>
@@ -1942,52 +1972,54 @@
 </tbody>
 </table>
 <h2 id="kuznechnoe-delo">Кузнечное дело<a class="headerlink" href="#kuznechnoe-delo" title="Permanent link">&para;</a></h2>
+<p>Открой ветку командой <code>/sm</code> или <code>/skillmenu</code>. В таблице указаны минимальные уровни ветки для каждой ступени навыка. Прибавки складываются. Например, обе ступени «Основ» вместе дают +2 к мастерству бронника и +2 к мастерству оружейника.</p>
 <table>
 <thead>
 <tr>
 <th>Навык</th>
-<th style="text-align: center;">Уровни</th>
-<th>Что даёт</th>
+<th style="text-align: center;">Уровень ветки</th>
+<th>Что даёт каждая ступень</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Основы кузнечного дела</strong></td>
-<td style="text-align: center;">1</td>
-<td><strong>+1</strong> к ковке брони, оружия и инструментов</td>
+<td style="text-align: center;">2 / 4</td>
+<td>+1 / +1 к обоим видам мастерства</td>
 </tr>
 <tr>
 <td><strong>Оружейное дело</strong></td>
-<td style="text-align: center;">3</td>
-<td><strong>+2</strong> к ковке оружия за каждый уровень</td>
+<td style="text-align: center;">3 / 7 / 10</td>
+<td>+1 / +2 / +2 к мастерству оружейника</td>
 </tr>
 <tr>
 <td><strong>Искусство бронника</strong></td>
-<td style="text-align: center;">3</td>
-<td><strong>+2</strong> к ковке брони за каждый уровень</td>
+<td style="text-align: center;">3 / 7 / 10</td>
+<td>+1 / +1 / +2 к мастерству бронника</td>
 </tr>
 <tr>
 <td><strong>Перековщик</strong></td>
-<td style="text-align: center;">1</td>
-<td>Можно перековывать вещи на <strong>столе перековки</strong></td>
-</tr>
-<tr>
-<td><strong>Мастер оружейник</strong></td>
-<td style="text-align: center;">1</td>
-<td><strong>+3</strong> к ковке оружия</td>
-</tr>
-<tr>
-<td><strong>Мастер бронник</strong></td>
-<td style="text-align: center;">1</td>
-<td><strong>+3</strong> к ковке брони</td>
+<td style="text-align: center;">6</td>
+<td>Открывает стол перековки после изучения основ</td>
 </tr>
 <tr>
 <td><strong>Заточник</strong></td>
-<td style="text-align: center;">1</td>
-<td>Можно улучшать оружие, броню и инструменты разными <strong>заточками</strong></td>
+<td style="text-align: center;">8</td>
+<td>Открывает заточки для снаряжения после «Перековщика»</td>
+</tr>
+<tr>
+<td><strong>Мастер оружейник</strong></td>
+<td style="text-align: center;">15</td>
+<td>+3 к мастерству оружейника после «Оружейного дела»</td>
+</tr>
+<tr>
+<td><strong>Мастер бронник</strong></td>
+<td style="text-align: center;">15</td>
+<td>+3 к мастерству бронника после «Искусства бронника»</td>
 </tr>
 </tbody>
 </table>
+<p>На 3-м уровне мастерства появляется первая зелёная колба, на 6-м — вторая. В <a href="../forging/#quality">руководстве по ковке</a> объясняем, от какого мастерства зависит рецепт и как собрать колбы до конца серии.</p>
 <h2 id="boy">Бой<a class="headerlink" href="#boy" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2147,9 +2179,9 @@
             </a>
           
           
-            <a class="sl-pager__link sl-pager__link--next" href="../roleplay/">
+            <a class="sl-pager__link sl-pager__link--next" href="../forging/">
               <span class="sl-pager__label">Далее →</span>
-              <span class="sl-pager__title">Ролевая игра</span>
+              <span class="sl-pager__title">Ковка</span>
             </a>
           
         </nav>
