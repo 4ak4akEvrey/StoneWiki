@@ -1118,6 +1118,8 @@
       
         
       
+        
+      
     
     
     
@@ -1185,6 +1187,34 @@
     
   
     <span class="sl-nav-pixel" aria-hidden="true" style="--sl-icon-x:0;--sl-icon-y:0"></span>Меню города
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class="sl-nav-pixel" aria-hidden="true" style="--sl-icon-x:3;--sl-icon-y:1"></span>Роли баронства
   
 
     
@@ -1298,7 +1328,29 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Бонусы по уровням
+        Что даёт каждый уровень
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Управление, оборона и торговля
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как подготовить здание к регистрации
       
     </span>
   </a>
@@ -1931,7 +1983,29 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Бонусы по уровням
+        Что даёт каждый уровень
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Управление, оборона и торговля
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как подготовить здание к регистрации
       
     </span>
   </a>
@@ -1983,41 +2057,156 @@
 
 
 <h1 id="_1">Особые здания<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<p>Чтобы принять больше жителей, построй <strong>жилой квартал</strong>. Для расширения гарнизона нужна <strong>казарма</strong>, а для увеличения вместимости <a href="../innovations/">казны</a> — <strong>рынок</strong>.</p>
-<h2 id="_2">Бонусы по уровням<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p>В таблице указан итоговый бонус одного здания с учётом его уровня.</p>
+<p>Если городу не хватает земли или мест для жителей, сравни жилое и рабочее здания. Для хранения престижа пригодится банк, для расширения гарнизона — казармы и военный штаб.</p>
+<h2 id="_2">Что даёт каждый уровень<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>В таблице указан весь бонус одного здания на текущем уровне. Например, жилое здание второго уровня даёт городу <strong>5 мест для жителей</strong>. При улучшении с первого уровня добавятся два места.</p>
 <table>
 <thead>
 <tr>
-<th>Постройка</th>
-<th>1-й уровень</th>
-<th>2-й уровень</th>
-<th>3-й уровень</th>
+<th>Здание</th>
+<th style="text-align: center;">Уровень</th>
+<th style="text-align: right;">Чанки</th>
+<th style="text-align: right;">Жители</th>
+<th style="text-align: right;">Вместимость казны</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Жилой квартал</td>
-<td>+3 жителя</td>
-<td>+8 жителей</td>
-<td>—</td>
+<td>Жилое</td>
+<td style="text-align: center;">I</td>
+<td style="text-align: right;">+5</td>
+<td style="text-align: right;">+3</td>
+<td style="text-align: right;">+200</td>
 </tr>
 <tr>
-<td>Казарма</td>
-<td>+5 бойцов</td>
-<td>+10 бойцов</td>
-<td>+20 бойцов</td>
+<td>Жилое</td>
+<td style="text-align: center;">II</td>
+<td style="text-align: right;">+10</td>
+<td style="text-align: right;">+5</td>
+<td style="text-align: right;">+500</td>
 </tr>
 <tr>
-<td>Рынок</td>
-<td>+50 к казне</td>
-<td>+150 к казне</td>
-<td>+300 к казне и ещё 25%</td>
+<td>Жилое</td>
+<td style="text-align: center;">III</td>
+<td style="text-align: right;">+15</td>
+<td style="text-align: right;">+7</td>
+<td style="text-align: right;">+700</td>
+</tr>
+<tr>
+<td>Рабочее</td>
+<td style="text-align: center;">I</td>
+<td style="text-align: right;">+6</td>
+<td style="text-align: right;">+2</td>
+<td style="text-align: right;">+200</td>
+</tr>
+<tr>
+<td>Рабочее</td>
+<td style="text-align: center;">II</td>
+<td style="text-align: right;">+12</td>
+<td style="text-align: right;">+3</td>
+<td style="text-align: right;">+500</td>
+</tr>
+<tr>
+<td>Рабочее</td>
+<td style="text-align: center;">III</td>
+<td style="text-align: right;">+16</td>
+<td style="text-align: right;">+3</td>
+<td style="text-align: right;">+700</td>
+</tr>
+<tr>
+<td>Банк</td>
+<td style="text-align: center;">I</td>
+<td style="text-align: right;">+5</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+1 000</td>
+</tr>
+<tr>
+<td>Банк</td>
+<td style="text-align: center;">II</td>
+<td style="text-align: right;">+7</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+2 000</td>
+</tr>
+<tr>
+<td>Банк</td>
+<td style="text-align: center;">III</td>
+<td style="text-align: right;">+15</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+7 000</td>
 </tr>
 </tbody>
 </table>
-<p>Рынок увеличивает сумму, которую город может хранить. Для торговли на <a href="../innovations/#auction">аукционе</a> нужен ещё и Рыночный узелок.</p>
-<p><strong>Зал совета</strong> позволяет главе племени выбрать форму правления в <a href="../menu/">меню города</a>.</p>
+<p>С <strong>II уровня рабочего здания</strong> в городе появляется должность <a href="../roles/">канцлера</a>. Вместимость казны показывает, сколько престижа город может хранить.</p>
+<h2 id="_3">Управление, оборона и торговля<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Постройка</th>
+<th>Что получает город</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Дворянская резиденция</strong></td>
+<td>+20 чанков, +4 места для жителей, +500 к вместимости казны и должность <a href="../roles/">регента</a>.</td>
+</tr>
+<tr>
+<td><strong>Казармы</strong></td>
+<td>Прибавка к лимиту бойцов по уровням — <strong>+5</strong>, <strong>+10</strong> и <strong>+20</strong>.</td>
+</tr>
+<tr>
+<td><strong>Военный штаб</strong></td>
+<td>+15 чанков, +15 к лимиту бойцов и одно место для <a href="../roles/">генерала армии</a>.</td>
+</tr>
+<tr>
+<td><strong>Рынок</strong></td>
+<td>Доступ к <a href="../innovations/#auction">аукциону</a>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">Как подготовить здание к регистрации<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p>Ниже — ориентиры для строительства. Перед началом работ согласуй план и уровень здания с бароном.</p>
+<table>
+<thead>
+<tr>
+<th>Здание</th>
+<th>I уровень</th>
+<th>II уровень</th>
+<th>III уровень</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Жилое</strong></td>
+<td>Спальня на 3 места, очаг и сундук</td>
+<td>5 спальных мест в двух комнатах и кухня</td>
+<td>7 спальных мест, общая столовая и кладовая</td>
+</tr>
+<tr>
+<td><strong>Рабочее</strong></td>
+<td>Мастерская с двумя рабочими местами и запасом сырья</td>
+<td>Три рабочих места и кабинет канцлера</td>
+<td>Три рабочих места, кабинет, отдельный склад и место выдачи заказов</td>
+</tr>
+<tr>
+<td><strong>Банк</strong></td>
+<td>Стойка кассира и запираемое хранилище</td>
+<td>Две кассы и комната для ведения счетов</td>
+<td>Зал для посетителей, архив и отдельное хранилище с охраной</td>
+</tr>
+<tr>
+<td><strong>Казармы</strong></td>
+<td>5 коек и стойки для оружия</td>
+<td>10 коек, оружейная и площадка для тренировок</td>
+<td>20 коек, оружейная, плац и караульное помещение</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Дворянская резиденция.</strong> Обустрой зал для приёмов, кабинет регента и жилые покои.</li>
+<li><strong>Военный штаб.</strong> Подготовь зал совета с картой местности, кабинет генерала и место для хранения донесений.</li>
+<li><strong>Рынок.</strong> Поставь хотя бы три прилавка, оставь между ними проход и обозначь вход вывеской.</li>
+</ul>
 <h2 id="registration">Как зарегистрировать постройку<a class="headerlink" href="#registration" title="Permanent link">&para;</a></h2>
 <p>Когда здание готово, обратись к барону, регенту или канцлеру. Они могут подать заявку на регистрацию. Если постройка нужна для <a href="../nodes/">узелка</a>, наведи курсор на его значок в <code>/node</code> и проверь, засчитана ли она.</p>
 

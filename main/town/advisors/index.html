@@ -1118,6 +1118,8 @@
       
         
       
+        
+      
     
     
     
@@ -1185,6 +1187,34 @@
     
   
     <span class="sl-nav-pixel" aria-hidden="true" style="--sl-icon-x:0;--sl-icon-y:0"></span>Меню города
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <span class="sl-nav-pixel" aria-hidden="true" style="--sl-icon-x:3;--sl-icon-y:1"></span>Роли баронства
   
 
     
@@ -1365,7 +1395,29 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Как управлять землёй
+        Как распорядиться землёй
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как сдать или снять чанк
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как настроить права жителей
       
     </span>
   </a>
@@ -1942,7 +1994,29 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Как управлять землёй
+        Как распорядиться землёй
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как сдать или снять чанк
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Как настроить права жителей
       
     </span>
   </a>
@@ -1992,8 +2066,20 @@
 </ol>
 <p><img alt="Рецепт земляного пергамента" src="../image/craft_2.png" /></p>
 <p><img alt="Выбор границ надела на карте" src="../image/map_image.png" /></p>
-<h2 id="_3">Как управлять землёй<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p>В меню надела выбери тип чанка. Например, для <a href="../innovations/#shop">лавки</a> понадобится «Магазин». В разделе <strong>«Права ролей»</strong> настрой доступ для крестьян — жителей, которых ты принял на свою землю. Эти права действуют только в пределах надела.</p>
+<h2 id="_3">Как распорядиться землёй<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>На своём наделе ты можешь <a href="#rent">сдать чанк в аренду</a>, <a href="../innovations/#shop">открыть лавку</a> или <a href="#rights">настроить права жителей</a>. Для лавки и аренды выбери разные чанки.</p>
+<h2 id="rent">Как сдать или снять чанк<a class="headerlink" href="#rent" title="Permanent link">&para;</a></h2>
+<p><strong>Владельцу.</strong> Встань на чанк своего надела и введи <code>/rent create 5 72</code>. Так ты сдашь этот чанк за <strong>5 престижа в день на 72 часа</strong>. Первое число задаёт плату за чанк в день, второе — срок в часах. Чтобы сдавать бессрочно, укажи только цену, например <code>/rent create 5</code>.</p>
+<p><strong>Арендатору.</strong> Снять землю может житель того же города. Встань на участок и введи <code>/rent info</code>, чтобы проверить цену и срок. Если условия подходят, введи <code>/rent</code> и нажми <strong>«Снять»</strong>. На счету должно хватать денег на первый день.</p>
+<p>Плата каждый день поступает владельцу. Посмотреть свои аренды можно через <code>/rent list</code>. Чтобы съехать, встань на арендованный участок, введи <code>/rent leave</code> и подтверди решение.</p>
+<h2 id="rights">Как настроить права жителей<a class="headerlink" href="#rights" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Введи <code>/land</code> и выбери свой надел. В разделе <strong>«Жители надела»</strong> нажми <strong>«Добавить жителя»</strong> и введи имя игрока. Чтобы принять приглашение, он должен быть в игре.</li>
+<li>Когда игрок вступит, нажми ЛКМ по его имени и выбери роль.</li>
+<li>Открой <strong>«Права ролей»</strong> и выбери эту роль. Нажми на нужное право, чтобы включить или отключить его. Например, <strong>«Продавец»</strong> разрешает ставить <a href="../innovations/#shop">лавки</a>.</li>
+</ol>
+<p><img alt="Право «Продавец» выключено. Нажми на значок, чтобы разрешить установку лавок" class="pixelated" height="190" src="../image/land-seller.png" width="566" /></p>
+<p>Настройка действует на всех жителей с этой ролью в пределах надела. Их <a href="../roles/">должности в баронстве</a> при этом сохраняются.</p>
 
 
 
