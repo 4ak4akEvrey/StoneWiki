@@ -63,8 +63,10 @@ nav:
       - 🐸 Монгреллы: main/races/mongrel.md
       - 👹 Огры: main/races/ogre.md
       - 🔥 Тифлинги: main/races/tiefling.md
-    - 🏰 Города:
-      - 📋 Основы: main/town/index.md
+    - 🏰 Города и баронства:
+      - 📋 Основание баронства: main/town/index.md
+      - 🧭 Меню города: main/town/menu.md
+      - 🌱 Узелки города: main/town/nodes.md
       - 🏗️ Система построек: main/town/systems.md
       - 💰 Экономика: main/town/innovations.md
       - 🗺️ Наделы: main/town/advisors.md
