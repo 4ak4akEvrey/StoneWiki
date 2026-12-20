@@ -66,6 +66,7 @@ nav:
     - 🏰 Города и баронства:
       - 📋 Основание баронства: main/town/index.md
       - 🧭 Меню города: main/town/menu.md
+      - 🧑 Роли баронства: main/town/roles.md
       - 🌱 Узелки города: main/town/nodes.md
       - 🏗️ Система построек: main/town/systems.md
       - 💰 Экономика: main/town/innovations.md
