@@ -51,7 +51,10 @@ nav:
       - 🎯 Дайсы: main/dice.md
       - 🌡️ Температура: main/temperature.md
     - 🏗️ Создание предметов:
+      - 🔥 Плавильни: main/smelting.md
       - ⛏️ Ковка: main/forging.md
+      - 🧬 Магическая прядильня: main/spinning.md
+      - 📖 Зачарования: main/enchanting.md
       - 🚿 Лейки: main/farming/cans.md
       - 🎵 Музыкальные инструменты: main/music.md
     - ⚔️ Расы:
